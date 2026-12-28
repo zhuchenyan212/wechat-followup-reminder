@@ -1,0 +1,38 @@
+{
+  "name": "wechat-followup-reminder",
+  "version": "1.1.2",
+  "description": "个微客户跟进怎么不漏？面向个人微信号/个微运营者的跟进计划与到期提醒 Skill。覆盖个微跟进计划、个人微信客户跟进、微信号到期提醒、微信续费提醒、个微跟进节奏、个人微信跟进优先级、微信号续费到期雷达、跟进日程表、个微催办话术、个人微信复购",
+  "keywords": [
+    "个人微信号",
+    "微信号",
+    "个微",
+    "私域运营",
+    "wechat",
+    "private-domain",
+    "个微跟进计划",
+    "个人微信客户跟进",
+    "微信号到期提醒",
+    "微信续费提醒",
+    "微信号续费到期雷达",
+    "个微催办话术",
+    "个人微信复购提醒",
+    "客户到期台账"
+  ],
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "engines": {
+    "node": ">=14.18"
+  },
+  "matrix": {
+    "plugin_id": "wechat-followup-reminder",
+    "plugin_name": "个人微信号跟进计划与到期提醒",
+    "task_label": "跟进提醒",
+    "skill_name": "个人微信号跟进计划与到期提醒"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  }
+}
